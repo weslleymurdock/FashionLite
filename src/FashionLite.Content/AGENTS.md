@@ -52,6 +52,6 @@ This project is the shared, build-time MonoGame Content Builder application. It 
 
 - Validate the builder project independently first.
 - Validate each executable target separately, passing the intended `MonoGamePlatform`.
-- Run Debian validation with `FashionLite.Debian.slnf`; do not attempt the iOS workload on Debian.
+- Run Debian validation with `FashionLite.Linux.slnf`; do not attempt the iOS workload on Debian.
 - Verify generated output paths and packaging for each platform. A successful builder compilation alone does not prove the assets are packaged or loadable.
 - Do not commit, push, or modify unrelated files unless explicitly requested.
