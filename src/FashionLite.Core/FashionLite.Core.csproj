@@ -6,5 +6,7 @@
     <PackageReference Include="MonoGame.Framework.Native" Version="3.8.7-preview.1">
       <PrivateAssets>All</PrivateAssets>
     </PackageReference>
+    <PackageReference Include="SharpGLTF.Core" Version="1.0.7" />
+    <PackageReference Include="SharpGLTF.Runtime" Version="1.0.7" />
   </ItemGroup>
 </Project>

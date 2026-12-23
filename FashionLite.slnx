@@ -1,4 +1,7 @@
 <Solution>
+    <Folder Name="/src/">
+        <Project Path="src/FashionLite.Content/FashionLite.Content.csproj" />
+    </Folder>
     <Project Path="src/FashionLite.Android/FashionLite.Android.csproj" />
     <Project Path="src/FashionLite.DesktopGL/FashionLite.DesktopGL.csproj" />
     <Project Path="src/FashionLite.WebGL/FashionLite.WebGL.csproj" />

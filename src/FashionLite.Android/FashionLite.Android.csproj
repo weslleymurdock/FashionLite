@@ -8,10 +8,10 @@
     <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.7-preview.1" />
-    <PackageReference Include="MonoGame.Framework.Android" Version="3.8.7-preview.1" />
+<PackageReference Include="MonoGame.Framework.Android" Version="3.8.7-preview.1" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\FashionLite.Core\FashionLite.Core.csproj" />
   </ItemGroup>    
+  <Import Project="../FashionLite.Content/BuildContent.targets" />
 </Project>
