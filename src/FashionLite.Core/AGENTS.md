@@ -35,5 +35,5 @@ This project owns the shared game runtime and the `FashionLite.Core.MainGame` im
 ## Validation
 
 - Build this project directly when validating runtime-only changes.
-- For solution-level validation on Debian, use `FashionLite.Debian.slnf`; the canonical solution also contains the iOS project, which requires the Apple workload.
+- For solution-level validation on Debian, use `FashionLite.Linux.slnf`; the canonical solution also contains the iOS project, which requires the Apple workload.
 - Report any missing content/runtime integration explicitly. Do not claim a source GLB is runtime-ready merely because it parses successfully.
