@@ -1,0 +1,7 @@
+<Solution>
+    <Project Path="src/FashionLite.Android/FashionLite.Android.csproj" />
+    <Project Path="src/FashionLite.DesktopGL/FashionLite.DesktopGL.csproj" />
+    <Project Path="src/FashionLite.WebGL/FashionLite.WebGL.csproj" />
+    <Project Path="src/FashionLite.iOS/FashionLite.iOS.csproj" />
+    <Project Path="src/FashionLite.Core/FashionLite.Core.csproj" />
+</Solution>

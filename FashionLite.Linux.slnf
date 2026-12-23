@@ -1,0 +1,11 @@
+{
+  "solution": {
+    "path": "FashionLite.slnx",
+    "projects": [
+      "src/FashionLite.Core/FashionLite.Core.csproj",
+      "src/FashionLite.DesktopGL/FashionLite.DesktopGL.csproj",
+      "src/FashionLite.WebGL/FashionLite.WebGL.csproj",
+      "src/FashionLite.Android/FashionLite.Android.csproj"
+    ]
+  }
+}
